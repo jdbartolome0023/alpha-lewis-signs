@@ -1,0 +1,540 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signee Report December 1 to 6 2026</title>
+<style>
+  :root{
+    --paper:#faf4e4;
+    --panel:#ffffff;
+    --ink:#533110;
+    --muted:#8a6a45;
+    --line:#e8dfc4;
+    --blue:#9cccee;
+    --blue-ink:#2f5a72;
+    --lavender:#d9d5eb;
+    --lavender-deep:#c3bce0;
+    --brown-deep:#3d2510;
+    --cream-on-brown:#f7ecd4;
+    --shadow: 0 1px 2px rgba(83,49,16,.06), 0 12px 30px -16px rgba(83,49,16,.25);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#2a1a0c;
+      --panel:#3d2510;
+      --ink:#f7ecd4;
+      --muted:#cdab7f;
+      --line:#54371a;
+      --blue:#9cccee;
+      --blue-ink:#dff0fb;
+      --lavender:#d9d5eb;
+      --lavender-deep:#c3bce0;
+      --brown-deep:#1e1208;
+      --cream-on-brown:#f7ecd4;
+      --shadow: 0 1px 2px rgba(0,0,0,.35), 0 12px 30px -16px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#2a1a0c;
+    --panel:#3d2510;
+    --ink:#f7ecd4;
+    --muted:#cdab7f;
+    --line:#54371a;
+    --blue:#9cccee;
+    --blue-ink:#dff0fb;
+    --lavender:#d9d5eb;
+    --lavender-deep:#c3bce0;
+    --brown-deep:#1e1208;
+    --cream-on-brown:#f7ecd4;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 12px 30px -16px rgba(0,0,0,.6);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    margin:0;
+    font-family:"Poppins", system-ui, -apple-system, sans-serif;
+    padding-inline:0;
+    padding-block:0 64px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  main{width:100%;max-width:760px;}
+  .gutter{padding-inline:20px;}
+
+  h1,h2,.wordmark{
+    font-family:"Baloo 2", "Poppins", sans-serif;
+    font-weight:800;
+  }
+
+  /* ---- Marquee strip ---- */
+  .marquee{
+    width:100%;
+    background:var(--blue);
+    color:var(--blue-ink);
+    overflow:hidden;
+    white-space:nowrap;
+    padding:8px 0;
+    font-weight:700;
+    font-size:.78rem;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+  }
+  .marquee span{padding-inline:18px;}
+
+  /* ---- Header ---- */
+  header{
+    padding:26px 20px 22px;
+  }
+  .brandrow{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:16px;
+  }
+  .mark{
+    width:40px;height:40px;border-radius:50%;
+    background:var(--blue);
+    flex:none;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;color:var(--blue-ink);font-size:1.2rem;
+    font-family:"Baloo 2", sans-serif;
+  }
+  .wordmark{
+    font-size:1.5rem;
+    letter-spacing:-.01em;
+    line-height:1;
+  }
+  .period{
+    font-size:.92rem;
+    color:var(--muted);
+    margin-top:3px;
+    font-weight:500;
+  }
+  .statusrow{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .pill{
+    font-size:.78rem;
+    font-weight:600;
+    padding:6px 14px;
+    border-radius:999px;
+    background:var(--panel);
+    border:1px solid var(--line);
+  }
+
+  /* ---- Full-bleed color block sections ---- */
+  .block{
+    border-radius:26px;
+    margin:0 20px 20px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .block.lavender{background:var(--lavender);color:var(--brown-deep);}
+  .block.brown{background:var(--brown-deep);color:var(--cream-on-brown);}
+  .block-inner{padding:26px 26px 8px;}
+  .block .eyebrow{
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:.72rem;
+    opacity:.65;
+  }
+  .block h2{
+    font-size:1.3rem;
+    margin:2px 0 18px;
+  }
+  .block.brown h2{color:var(--cream-on-brown);}
+  .block.lavender h2{color:var(--brown-deep);}
+
+  ul.tasklist{list-style:none;margin:0;padding:0;}
+  ul.tasklist li{
+    padding:15px 0;
+    border-top:1px solid rgba(0,0,0,.08);
+    display:flex;
+    gap:13px;
+    align-items:flex-start;
+  }
+  .block.brown ul.tasklist li{border-top:1px solid rgba(255,255,255,.12);}
+  ul.tasklist li:first-child{border-top:none;}
+  ul.tasklist .chip{
+    flex:none;
+    font-size:.66rem;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    padding:4px 10px;
+    border-radius:999px;
+    margin-top:2px;
+    white-space:nowrap;
+    background:var(--panel);
+    color:var(--ink);
+  }
+  .block.brown .chip{background:var(--blue);color:var(--blue-ink);}
+  .block.lavender .chip{background:#ffffff;color:var(--brown-deep);}
+  ul.tasklist .body{flex:1;}
+  ul.tasklist .body p{margin:0;line-height:1.55;font-size:.94rem;}
+  ul.tasklist .body .who{
+    display:block;
+    margin-top:6px;
+    font-size:.78rem;
+    opacity:.75;
+    font-weight:500;
+  }
+
+  /* ---- Checklist (cream panel) ---- */
+  section.checklist{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:26px;
+    box-shadow:var(--shadow);
+    margin:0 20px 20px;
+    padding:26px 26px 10px;
+  }
+  section.checklist > .heading{
+    margin-bottom:6px;
+  }
+  section.checklist > .heading h2{font-size:1.3rem;margin:2px 0 4px;}
+  .checklist-sub{font-size:.86rem;color:var(--muted);margin-bottom:18px;}
+
+  .phase{margin-bottom:22px;}
+  .phase-head{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:10px;
+  }
+  .phase-num{
+    width:24px;height:24px;border-radius:50%;
+    background:var(--blue);color:var(--blue-ink);
+    font-size:.76rem;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+    flex:none;
+  }
+  .phase-title{font-weight:700;font-size:.98rem;}
+  .phase-count{
+    margin-left:auto;
+    font-size:.76rem;
+    color:var(--muted);
+    font-weight:600;
+    font-variant-numeric:tabular-nums;
+  }
+  ul.checkrows{list-style:none;margin:0 0 0 34px;padding:0;}
+  ul.checkrows li{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    padding:7px 0;
+    font-size:.92rem;
+    line-height:1.5;
+  }
+  .box{
+    flex:none;
+    width:17px;height:17px;
+    border-radius:5px;
+    border:2px solid var(--blue);
+    margin-top:3px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  li.done .box{background:var(--blue);}
+  li.done .box::after{
+    content:"";
+    width:8px;height:5px;
+    border-left:2px solid var(--blue-ink);
+    border-bottom:2px solid var(--blue-ink);
+    transform:rotate(-45deg) translate(0,-1px);
+  }
+  li.done span.txt{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line);}
+  li:not(.done) span.txt{color:var(--ink);}
+
+
+  /* ---- Numbers panel ---- */
+  section.numbers{
+    background:var(--panel);
+    color:var(--ink);
+    border:1px solid var(--line);
+    border-radius:26px;
+    box-shadow:var(--shadow);
+    margin:0 20px 20px;
+    padding:26px 26px 22px;
+  }
+  section.numbers .eyebrow{
+    font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;color:var(--muted);
+  }
+  section.numbers h2{font-size:1.3rem;margin:2px 0 6px;}
+  section.numbers .sub{font-size:.86rem;color:var(--muted);margin:0 0 18px;line-height:1.5;}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:18px;}
+  @media (min-width:560px){.stats{grid-template-columns:repeat(4,1fr);}}
+  .stat{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:14px 14px 12px;
+  }
+  .stat .num{font-family:"Baloo 2","Poppins",sans-serif;font-weight:800;font-size:1.55rem;line-height:1.1;color:var(--ink);}
+  .stat .lab{font-size:.74rem;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.35;}
+  section.numbers ul.notes{list-style:none;margin:0;padding:0;}
+  section.numbers ul.notes li{
+    padding:10px 0;border-top:1px solid var(--line);font-size:.92rem;line-height:1.55;color:var(--ink);
+  }
+  section.numbers ul.notes li:first-child{border-top:none;}
+
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:.8rem;
+    padding:8px 20px 0;
+    font-weight:500;
+  }
+
+  /* ---- Weekly comparison tables ---- */
+  .tblwrap{overflow-x:auto;margin:0 -6px 6px;padding:0 6px;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:520px;font-size:.86rem;}
+  table.cmp th,table.cmp td{padding:9px 8px;text-align:right;border-top:1px solid var(--line);vertical-align:top;color:var(--ink);}
+  table.cmp th:first-child,table.cmp td:first-child{text-align:left;font-weight:600;}
+  table.cmp thead th{border-top:none;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700;vertical-align:bottom;}
+  table.cmp td.mo,table.cmp th.mo{background:var(--paper);font-weight:700;}
+  table.cmp td.small{font-size:.76rem;line-height:1.4;font-weight:500;color:var(--muted);}
+  table.cmp tr.sub td{font-size:.76rem;color:var(--muted);}
+  .cap{font-size:.8rem;color:var(--muted);margin:6px 0 16px;line-height:1.5;}
+  section.numbers h3{font-family:"Baloo 2","Poppins",sans-serif;font-weight:800;font-size:1.05rem;margin:22px 0 8px;color:var(--ink);}
+</style>
+
+<div class="marquee">
+  <span>SIGNEE &middot; REPORT &middot; SIGNEE &middot; REPORT &middot; SIGNEE &middot; REPORT &middot; SIGNEE &middot; REPORT &middot;</span>
+</div>
+
+<main>
+
+  <header>
+    <div class="brandrow">
+      <div class="mark">S</div>
+      <div>
+        <div class="wordmark">Signee</div>
+        <div class="period">Report &middot; December 1&ndash;6 2026</div>
+      </div>
+    </div>
+    <div class="statusrow">
+      <span class="pill">Ads are live</span>
+      <span class="pill">Alpha Lewis Signs</span>
+    </div>
+  </header>
+
+  <section class="numbers">
+    <div class="eyebrow">December 1&ndash;6</div>
+    <h2>The six days at a glance</h2>
+    <p class="sub">From Tuesday December 1 to Sunday December 6, for the search ads and Google Shopping together. I compare it with the last full week, Monday November 23 to Sunday November 29.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">8,919</div><div class="lab">Impressions (times an ad was shown)</div></div>
+      <div class="stat"><div class="num">104</div><div class="lab">Clicks to your site</div></div>
+      <div class="stat"><div class="num">A$181</div><div class="lab">Spent</div></div>
+      <div class="stat"><div class="num">A$1.74</div><div class="lab">Average cost per click</div></div>
+    </div>
+    <ul class="notes">
+      <li>The last full week had 128 clicks for A$213 (A$1.66 each). These six days had 104 clicks for A$181 (A$1.74 each), so about the same spend per day with slightly fewer clicks, and no sale from the ads in either period.</li>
+      <li>Google Shopping again brought most of the visits: 63 clicks at A$1.50 each, against 41 clicks at A$2.12 each from the search ads. Almost everyone Shopping sends opens a sign page straight away.</li>
+      <li>The search ads lost fewer chances to the daily budget (12 in every 100 against 18 the week before), which fits with the budget now being shared differently. Fewer search visitors opened a sign page (43 in every 100 against 57), but these are small numbers, around 40 people, so I am watching it and not reading much into one week.</li>
+      <li>No online orders came in on these six days, from the ads or any other source.</li>
+    </ul>
+  </section>
+
+  <section class="numbers">
+    <div class="eyebrow">Compared with the last full week</div>
+    <h2>Search ads and Google Shopping</h2>
+    <h3>Search ads</h3>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Nov 23&ndash;29</th><th>Dec 1&ndash;6</th></tr></thead><tbody>
+<tr><td>Impressions (times an ad was shown)</td><td>793</td><td>811</td></tr>
+<tr><td>Clicks to your site</td><td>51</td><td>41</td></tr>
+<tr><td>Click rate (clicks out of every 100 times shown)</td><td>6.4</td><td>5.1</td></tr>
+<tr><td>Spent</td><td>A$109</td><td>A$87</td></tr>
+<tr><td>Average cost per click</td><td>A$2.14</td><td>A$2.12</td></tr>
+<tr><td>Chances to be shown that were used (out of 100)</td><td>about 10</td><td>about 10</td></tr>
+<tr><td>Chances lost because the daily budget ran out (out of 100)</td><td>18</td><td>12</td></tr>
+<tr><td>Clicks from phones</td><td>88%</td><td>73%</td></tr>
+<tr><td>What changed</td><td>Phrases that were never shown paused. Henry back in Shopping.</td><td>More unrelated searches blocked. Budget shared differently. Lower bids on phones from December 4.</td></tr>
+</tbody></table></div>
+    <h3>Google Shopping</h3>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Nov 23&ndash;29</th><th>Dec 1&ndash;6</th></tr></thead><tbody>
+<tr><td>Impressions (times an ad was shown)</td><td>8,518</td><td>8,108</td></tr>
+<tr><td>Clicks to your site</td><td>77</td><td>63</td></tr>
+<tr><td>Click rate (clicks out of every 100 times shown)</td><td>0.9</td><td>0.8</td></tr>
+<tr><td>Spent</td><td>A$104</td><td>A$94</td></tr>
+<tr><td>Average cost per click</td><td>A$1.35</td><td>A$1.50</td></tr>
+<tr><td>Chances to be shown that were used (out of 100)</td><td>38</td><td>40</td></tr>
+<tr><td>Clicks from phones</td><td>61%</td><td>70%</td></tr>
+<tr><td>Sales counted by Google Ads</td><td>0</td><td>0</td></tr>
+<tr><td>What changed</td><td>Walter shown as pick up only on the website.</td><td>A list of blocked searches added for the first time (December 4). Daily budget raised.</td></tr>
+</tbody></table></div>
+    <p class="cap">The December column covers six days and the November column seven, so the totals are not exactly like for like. The cost per click is the fairer comparison. The blocked searches and the budget change both started on December 4, so I will read them again on a full week.</p>
+  </section>
+
+  <section class="numbers">
+    <div class="eyebrow">Where the clicks went</div>
+    <h2>Search clicks by group of ads</h2>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th>Group of ads (clicks)</th><th>Nov 23&ndash;29</th><th>Dec 1&ndash;6</th><th>Spent Dec 1&ndash;6</th></tr></thead><tbody>
+<tr><td>Retail and salon signage</td><td>10</td><td>12</td><td>A$27</td></tr>
+<tr><td>A-frame and sidewalk signs</td><td>9</td><td>10</td><td>A$21</td></tr>
+<tr><td>Wall and hanging signs</td><td>4</td><td>9</td><td>A$20</td></tr>
+<tr><td>Illuminated signs</td><td>23</td><td>8</td><td>A$15</td></tr>
+<tr><td>Cafe and restaurant signage</td><td>4</td><td>1</td><td>A$2</td></tr>
+<tr><td>Open and closed signs</td><td>1</td><td>1</td><td>A$1</td></tr>
+<tr><td>Total</td><td>51</td><td>41</td><td>A$87</td></tr>
+</tbody></table></div>
+    <p class="cap">Retail and salon, A-frame and wall and hanging brought the most clicks this time. Illuminated signs, which led the week before, dropped from 23 clicks to 8. I do not know yet whether that is a real change or just a quiet few days, so I will keep an eye on it.</p>
+  </section>
+
+  <section class="numbers">
+    <div class="eyebrow">After the click</div>
+    <h2>What visitors did</h2>
+    <p class="sub">Counted by person, so someone who comes back in the same period is counted once.</p>
+    <div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Nov 23&ndash;29</th><th>Dec 1&ndash;6</th></tr></thead><tbody>
+<tr><td>People who visited from a search ad</td><td>44</td><td>37</td></tr>
+<tr><td>People who visited from Google Shopping</td><td>70</td><td>49</td></tr>
+<tr><td>Search ad visitors who opened a sign page (out of 100)</td><td>57</td><td>43</td></tr>
+<tr><td>Shopping visitors who opened a sign page (out of 100)</td><td>99</td><td>98</td></tr>
+<tr><td>Visitors from ads who added a sign to the cart</td><td>1</td><td>1</td></tr>
+<tr><td>Visits from normal Google searches, no ad</td><td>18</td><td>9</td></tr>
+<tr><td>Online orders from the ads</td><td>0</td><td>0</td></tr>
+<tr><td>Online orders in total</td><td>2</td><td>0</td></tr>
+</tbody></table></div>
+    <p class="cap">More than half of the people who clicked on a search ad this time did not open a sign page, and the sign pages themselves show a pop-up on phones that I think plays a part. That is why I have raised it with Nic.</p>
+  </section>
+
+  <div class="block lavender">
+    <div class="block-inner">
+      <div class="eyebrow">December 1&ndash;6</div>
+      <h2>What I did</h2>
+      <ul class="tasklist">
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Added a list of blocked searches to Google Shopping. It had none, so it was showing signs for things we do not sell, such as letterboxes, shoes and other shops&rsquo; names. I added 37 blocked phrases there and 25 more to the search ads, covering other sign sellers, big retailers, things we do not make and general question searches. I read the first days afterwards and the searches that are coming through look much closer to signs.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Moved some of the daily budget from the search ads to Google Shopping, inside the same overall monthly budget, because Shopping is costing less per click. Nothing was added to the total.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Lowered the search ad bids on phones by 25 in every 100. Most clicks come from phones but fewer of those visitors stay and look around, so I am asking Google to pay a little less for them. It has only been running for a few days, so I will read it properly next week.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Looked at a sign page on a phone. A pop-up offering 10% off opens over the middle of the page as soon as someone scrolls, and it covers the price, the options and the Add to Cart button until it is closed. I think this is the clearest reason phone visitors leave. I have written to Nic about it.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Checked the website banner and Walter&rsquo;s shipping wording with Nic. Thank you Nic for the quick reply: the banner stays as it is.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Sent the final November report with the full month, 1 to 30.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Done</span>
+          <div class="body">
+            <p>Wrote a plan for Facebook and Instagram ads inside the same monthly budget and emailed it to you both for a yes. Nothing has been set up yet.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="block brown">
+    <div class="block-inner">
+      <div class="eyebrow">Blocking</div>
+      <h2>Waiting on you</h2>
+      <ul class="tasklist">
+        <li>
+          <span class="chip">Needed</span>
+          <div class="body">
+            <p>Facebook and Instagram ads: I would like a yes to the plan in my email of Thursday December 3 (no budget increase, about A$225 a month of the same A$1,200). Once you say yes I will send the steps to create the Meta business account.</p>
+            <span class="who">From: Kim and Nic</span>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Needed</span>
+          <div class="body">
+            <p>Please add a second person you trust as an administrator on the Google Ads account, so you are never locked out if one login has a problem. I can send the steps.</p>
+            <span class="who">From: Kim, not urgent</span>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Needed</span>
+          <div class="body">
+            <p>The main picture on each sign page loads a little late, which slows the page on phones. A small change to the website can make it show sooner. I would back up the website theme first and check the live pages after. May I go ahead?</p>
+            <span class="who">From: Nic and Kim</span>
+          </div>
+        </li>
+        <li>
+          <span class="chip">Needed</span>
+          <div class="body">
+            <p>The 10% off pop-up covers the Add to Cart button on phones. Could it come up after about 30 seconds, or not show on sign pages at all? I sent this to Nic as a separate message.</p>
+            <span class="who">From: Nic</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="block lavender">
+    <div class="block-inner">
+      <div class="eyebrow">Still to do</div>
+      <h2>Pending on my side</h2>
+      <ul class="tasklist">
+        <li>
+          <span class="chip">1</span>
+          <div class="body">
+            <p>Read the pop-up change once it is made, by looking at how many phone visitors add a sign to the cart before and after.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">2</span>
+          <div class="body">
+            <p>Read the lower phone bids and the new blocked searches again next week, once there is a full week of data.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">3</span>
+          <div class="body">
+            <p>Read the wall and hanging test again at about 60 clicks. It has 34 so far, and it should be judged after the pop-up is fixed.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">4</span>
+          <div class="body">
+            <p>Check the next sale from an ad the same way as the first one, to make sure Google Ads counts it and the ad click is recorded against the order.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">5</span>
+          <div class="body">
+            <p>Keep removing the extra links Google adds by itself, checking every week.</p>
+          </div>
+        </li>
+        <li>
+          <span class="chip">6</span>
+          <div class="body">
+            <p>Brand names of other sign sellers: I recommend we keep ads off those searches for now. There is nothing you need to do unless you would like me to test it.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>Prepared by Josette</footer>
+
+</main>
