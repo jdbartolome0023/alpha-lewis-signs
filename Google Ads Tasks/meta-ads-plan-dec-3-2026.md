@@ -1,6 +1,25 @@
 # Signee Meta Ads plan (draft, 3 Dec 2026)
 
-Status: draft for Josette's review. Nothing built, nothing sent to Kim or Nic. Meta account, Pixel and ad account do not exist yet (confirmed by Josette 10 Nov 2026).
+Status: draft for Josette's review. Updated 16 Dec 2026 with the accounts that now exist. Nothing built as an ad, nothing published.
+
+## Where we are (16 Dec 2026)
+
+| Item | State |
+|---|---|
+| Business portfolio | Signee, ID 1647908153779972. Josette and Kim both Full access. Nic is not in it. |
+| Facebook Page | Signee, ID 1566035456589574 (public ID 61597641320829). Bare: default blue S picture, 0 followers, no posts, website link and "E-commerce website" label only. Josette Full access. |
+| Instagram | @signeesigns, ID 17841474799054488, linked to the portfolio. 14 posts, 74 followers. |
+| Ad account | Signee, ID 2433527237458917, AUD, Melbourne time. Created by Josette 14 Dec. Kim set herself Full access and added the card (Visa ending 7421, Default) on 15 Dec. Business information saved 16 Dec: Alpha Lewis Signs Pty. Ltd., 242 Dryburgh Street, North Melbourne VIC 3051, ABN 85 082 813 796 (Meta's own text says a valid ABN means no GST is charged; not yet seen on a real invoice). |
+| Datasets and pixels | None in the portfolio (read 16 Dec). Catalogues not checked. |
+| Shopify | Only the Online Store channel is installed; custom pixels are GA4 Purchase Tracking and GA4 Funnel Events. No Meta Pixel. Josette's login cannot open Settings > Apps or Sales channels. Permission asked from Nic on WhatsApp 15 Dec. |
+| Cookie banner | None seen in the home page content on 16 Dec (footer not read). |
+| Budget | A$225 a month approved by Josette and by Kim's yes to the 3 Dec email route (Josette confirmed 11 Dec). Campaigns not started. |
+
+Pixel route: use ONE route only. The Shopify Facebook and Instagram channel is preferred (Pixel, server events and catalogue together). Running the channel AND a Google Tag Manager Pixel would send each event twice with different event IDs, so Meta cannot remove the duplicates and the add to cart counts get inflated. Google Tag Manager is the fallback only if the channel cannot be installed.
+
+Live prices read 16 Dec from the home page: Walter from $449, Flossy $229, Winnie $319, Mabel $259, Stanley $289, Henry $119, Theodore $229, Lottie $329, Mini Theodore $159, Mini Flossy $159. Henry was $138 in October ad headlines, so the Google Ads Henry headline needs a check.
+
+Ad drafts for review: `meta-ad-drafts-dec-16-2026.md`.
 
 ## Why Meta, and what it is for
 
