@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signee: response to the 14 December audit (paid ads points)</title>
+<style>
+  :root { --ink:#1c1f23; --muted:#5b6470; --line:#e3e6ea; --bg:#fafbfc; --card:#ffffff; --ok:#1e7a4c; --warn:#b26a00; --bad:#a3262a; --blue:#2b5fd9; --blue2:#9db6f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 6px; }
+  h2 { font-size:21px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin:0 0 22px; }
+  .lead { border-left:5px solid var(--blue); }
+  .claim { font-size:14px; color:var(--muted); margin:0 0 6px; }
+  .verdict { display:inline-block; font-size:13px; font-weight:600; padding:3px 10px; border-radius:999px; margin:6px 0 12px; }
+  .v-no { background:#fdeaea; color:var(--bad); }
+  .v-part { background:#fff3dc; color:var(--warn); }
+  table { border-collapse:collapse; width:100%; margin:12px 0 4px; font-size:15px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; color:var(--muted); font-size:13px; }
+  td.n, th.n { text-align:right; white-space:nowrap; }
+  tr.hl td { background:#eef3ff; }
+  ul { margin:8px 0 0 20px; padding:0; }
+  li { margin:4px 0; }
+  .bar { height:14px; border-radius:4px; background:var(--blue); }
+  .bar.b2 { background:var(--blue2); }
+  .bar.red { background:#d97b7b; }
+  .barrow { display:grid; grid-template-columns:190px 1fr 90px; gap:10px; align-items:center; margin:8px 0; font-size:14px; }
+  .barrow span:last-child { text-align:right; }
+  .note { font-size:14px; color:var(--muted); margin-top:10px; }
+  .src { font-size:13px; color:var(--muted); margin-top:12px; border-top:1px solid var(--line); padding-top:10px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:12px 0; }
+  .stat { border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .stat b { display:block; font-size:22px; }
+  .stat small { color:var(--muted); }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Signee: response to the 14 December audit, paid ads points</h1>
+<p class="sub">Prepared 17 December 2026. Every figure was read from the live accounts on 17 December: Google Ads, Google Analytics, Google Merchant Center and Shopify. Google Ads figures cover 7 October to 17 December 2026 unless stated.</p>
+
+<div class="card lead">
+  <h2>The headline finding</h2>
+  <p>The audit says every one of the 7 orders since 2 November started with a Google organic search. Our records hold the same 7 orders, matching the audit's own totals to the dollar (A$914 for 2 to 22 November and A$1,132 for 23 November to 13 December). Google Analytics shows <b>one</b> of them started from Google organic search, and <b>two</b> started from a Signee Shopping ad.</p>
+  <ul>
+    <li>Google Merchant Center shows all 10 products approved with nothing under "Needs attention", so the Henry fix is not needed.</li>
+    <li>Search has no sale yet, and I agree with the audit on that point. It was already cut to A$12 a day on 4 December and I give a pause or keep recommendation after the 18 December read.</li>
+    <li>The extra Google tag is known and I plan to remove it safely, keeping Tag Manager for Search Console.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <p class="claim">Audit claim: "Every one of the 7 orders since 2 November started with a Google organic search" and "0 of 7 orders started from an ad."</p>
+  <h2>The same 7 orders show a different first visit</h2>
+  <span class="verdict v-no">Our records differ</span>
+  <table>
+    <tr><th>Date</th><th class="n">Amount</th><th>First visit (how the buyer first found Signee)</th><th>Visit that completed the purchase</th></tr>
+    <tr><td>9 Nov</td><td class="n">A$228.00</td><td>Direct</td><td>Direct</td></tr>
+    <tr><td>19 Nov</td><td class="n">A$418.00</td><td>Direct</td><td>Direct</td></tr>
+    <tr class="hl"><td>21 Nov</td><td class="n">A$268.20</td><td><b>Google ad (Signee Shopping AU)</b></td><td>Google ad</td></tr>
+    <tr><td>23 Nov</td><td class="n">A$229.00</td><td>Direct</td><td>Not recorded</td></tr>
+    <tr><td>26 Nov</td><td class="n">A$229.00</td><td>Google organic search</td><td>Google organic search</td></tr>
+    <tr class="hl"><td>9 Dec</td><td class="n">A$376.20</td><td><b>Google ad (Signee Shopping AU)</b></td><td>Klaviyo email</td></tr>
+    <tr><td>12 Dec</td><td class="n">A$298.00</td><td>Bing organic search</td><td>Bing organic search</td></tr>
+  </table>
+  <p class="note">Totals: 9, 19 and 21 November add to A$914.20 and 23 and 26 November with 9 and 12 December add to A$1,132.20. These are the audit's A$914 and A$1,132, so we are looking at the same orders.</p>
+  <p><b>First visit source, count of the 7 orders:</b></p>
+  <div class="barrow"><span>Direct</span><span><div class="bar b2" style="width:43%"></div></span><span>3 of 7</span></div>
+  <div class="barrow"><span>Google ad (Shopping)</span><span><div class="bar" style="width:29%"></div></span><span>2 of 7</span></div>
+  <div class="barrow"><span>Google organic search</span><span><div class="bar red" style="width:14%"></div></span><span>1 of 7</span></div>
+  <div class="barrow"><span>Bing organic search</span><span><div class="bar b2" style="width:14%"></div></span><span>1 of 7</span></div>
+  <ul>
+    <li>Google Ads counts both ad-started sales as Shopping conversions: 2 conversions worth A$644.40 (268.20 plus 376.20).</li>
+    <li>The 9 December buyer clicked a Shopping ad first and returned through a Klaviyo email to buy. Google Analytics credits the email for the final visit, and the ad for the first visit.</li>
+    <li>The audit's own "How the site is tracking" table lists 1 Shopping sale for 2 to 22 November, which already contradicts "0 of 7".</li>
+    <li>The audit says Shopify records the first visit for each order. In the Signee store, the order pages show no traffic source, so I would like to know where that source data comes from.</li>
+  </ul>
+  <p class="src">Sources: Google Analytics purchase events by first visit source and purchase visit source, 2 November to 17 December 2026; Google Ads conversions by campaign; Shopify order timeline (read only).</p>
+</div>
+
+<div class="card">
+  <p class="claim">Audit claim: "Fix Henry in Merchant Center (Products, Needs attention) so all 10 products show."</p>
+  <h2>All 10 products are approved, Henry included</h2>
+  <span class="verdict v-no">Our records differ</span>
+  <div class="stats">
+    <div class="stat"><b>10</b><small>products in Merchant Center</small></div>
+    <div class="stat"><b>10</b><small>approved</small></div>
+    <div class="stat"><b>0</b><small>limited, not approved or under review</small></div>
+    <div class="stat"><b>Empty</b><small>"Needs attention" tab</small></div>
+  </div>
+  <ul>
+    <li>Henry Open Closed Sign has had 3,708 impressions and 31 clicks in Shopping ads since launch.</li>
+    <li>The return policy is Verified for all 10 products: returns for defective products only, no exchanges. This matches the live refund policy at <a href="https://signeesigns.com.au/policies/refund-policy">signeesigns.com.au/policies/refund-policy</a>.</li>
+    <li>Store quality shows a "Return cost: Incomplete" note. It appears because Signee does not accept change of mind returns, so there is no return window or method to declare. It does not affect whether products show, and declaring an offer Signee does not make would be inaccurate.</li>
+  </ul>
+  <p class="src">Source: Google Merchant Center overview, Products and Store quality pages (read only), 17 December 2026.</p>
+</div>
+
+<div class="card">
+  <p class="claim">Audit claim: "Remove the duplicate Google tag."</p>
+  <h2>Three Google tags load: two are intentional, one can go</h2>
+  <span class="verdict v-part">We partly agree</span>
+  <table>
+    <tr><th>Tag</th><th>Where it loads</th><th>What it does</th><th>Plan</th></tr>
+    <tr><td>G-8LB953WBW4</td><td>Directly in the theme</td><td>Holds the orders and feeds Google Ads. Set up by the search optimisation provider.</td><td>Keep</td></tr>
+    <tr><td>GTM-NFD4DZ2H</td><td>Tag Manager container</td><td>Verifies Search Console for the site. Also the planned home of future tracking tags.</td><td>Keep the container</td></tr>
+    <tr><td>G-16K9H45R2V</td><td>Inside the Tag Manager container</td><td>Sends page views to a separate Google Analytics property that does not hold orders and does not feed Google Ads.</td><td>Remove this tag once I have confirmed nothing uses that property</td></tr>
+  </table>
+  <p class="note">I agree the extra tag adds load time. On 10 November I deliberately did not publish a change that would have sent the same page views twice to the orders property. Removing only the one tag inside Tag Manager is the safe route.</p>
+  <p class="src">Source: tags loaded on the live home page, checked 17 December 2026.</p>
+</div>
+
+<div class="card">
+  <p class="claim">Audit claim: "Pause the Search ads campaign. 291 Search ad visits and 0 sales in six weeks."</p>
+  <h2>Search has no sale yet: agreed, and it is already being reduced</h2>
+  <span class="verdict v-part">We partly agree</span>
+  <p>The audit could not see ad spend. Here it is, side by side:</p>
+  <div class="barrow"><span>Search, spend</span><span><div class="bar b2" style="width:100%"></div></span><span>A$1,668.56</span></div>
+  <div class="barrow"><span>Shopping, spend</span><span><div class="bar b2" style="width:49.5%"></div></span><span>A$825.32</span></div>
+  <div class="barrow"><span>Shopping, sales value</span><span><div class="bar" style="width:38.6%"></div></span><span>A$644.40</span></div>
+  <div class="barrow"><span>Search, sales value</span><span><div class="bar" style="width:0.4%"></div></span><span>A$0.00</span></div>
+  <table>
+    <tr><th></th><th class="n">Clicks</th><th class="n">Spend</th><th class="n">Conversions</th><th class="n">Spend, 10 to 16 Dec</th></tr>
+    <tr><td>Signee Search AU</td><td class="n">733</td><td class="n">A$1,668.56</td><td class="n">0</td><td class="n">A$89.63</td></tr>
+    <tr><td>Signee Shopping AU</td><td class="n">557</td><td class="n">A$825.32</td><td class="n">2</td><td class="n">A$143.24</td></tr>
+  </table>
+  <ul>
+    <li>Search budget is now A$12 a day, and mobile bids were lowered by 25% on 4 December (85% of Search clicks come from mobile).</li>
+    <li>Search shows an impression share of 10.0%, with 73.4% of the missed impressions lost to ad rank. It competes for visibility on a small budget.</li>
+    <li>Shopping has returned A$0.78 in sales for each A$1 spent so far. It is not profitable yet, so I agree with judging it on sales over the next four weeks.</li>
+    <li>Next step: the planned read of the 4 December changes on Friday 18 December, then a recommendation to pause, keep, or move budget to Shopping, with the numbers.</li>
+  </ul>
+  <p class="src">Sources: Google Ads campaign report, 7 October to 17 December 2026; daily cost for 10 to 16 December; Google Analytics paid funnel for the same period (20 add to cart events from 15 users, 3 begin checkout, 1 paid purchase).</p>
+</div>
+
+<div class="card">
+  <h2>Where I agree with the audit</h2>
+  <ul>
+    <li>The home page is slow on phones (15.5 seconds to show the main content). Removing the extra tag and loading the animation scripts only where they are used are both worthwhile.</li>
+    <li>The café collection page is a strong organic opportunity: it sits on page 2 of Google for roughly 480 searches a month.</li>
+    <li>Shopping should keep running and be judged on sales over the next four weeks.</li>
+  </ul>
+</div>
+
+</main>
+</body>
+</html>
